@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" fill="none">
+  <defs>
+    <linearGradient id="bg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1c1917"/>
+      <stop offset="100%" style="stop-color:#292524"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg1)"/>
+  <path d="M600 200 L900 450 L900 750 L300 750 L300 450 Z" stroke="#f59e0b" stroke-width="2" fill="none" opacity="0.6"/>
+  <path d="M600 350 L600 750" stroke="#f59e0b" stroke-width="1.5" opacity="0.5"/>
+  <text x="600" y="520" text-anchor="middle" fill="#a8a29e" font-size="24" font-family="system-ui,sans-serif">>4C;L=K9 4><</text>
+  <text x="600" y="560" text-anchor="middle" fill="#78716c" font-size="16">0<5=8B5 =0 A2>Q D>B> (hero.jpg)</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" fill="none">
+  <defs>
+    <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1c1917"/>
+      <stop offset="100%" style="stop-color:#292524"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="400" fill="url(#bg3)"/>
+  <circle cx="250" cy="200" r="40" stroke="#ea580c" stroke-width="2" fill="none" opacity="0.6"/>
+  <circle cx="500" cy="200" r="40" stroke="#ea580c" stroke-width="2" fill="none" opacity="0.6"/>
+  <circle cx="750" cy="200" r="40" stroke="#ea580c" stroke-width="2" fill="none" opacity="0.6"/>
+  <line x1="290" y1="200" x2="460" y2="200" stroke="#f59e0b" stroke-width="1" opacity="0.5"/>
+  <line x1="540" y1="200" x2="710" y2="200" stroke="#f59e0b" stroke-width="1" opacity="0.5"/>
+  <text x="500" y="300" text-anchor="middle" fill="#a8a29e" font-size="18" font-family="system-ui,sans-serif">0: MB> @01>B05B  how.jpg</text>
+</svg>

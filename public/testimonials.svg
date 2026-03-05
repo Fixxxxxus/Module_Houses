@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bg4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1c1917"/>
+      <stop offset="100%" style="stop-color:#292524"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg4)"/>
+  <rect x="250" y="150" width="300" height="200" rx="8" stroke="#f59e0b" stroke-width="1.5" fill="none" opacity="0.5"/>
+  <text x="400" y="270" text-anchor="middle" fill="#a8a29e" font-size="20" font-family="system-ui,sans-serif">Отзывы клиентов</text>
+  <text x="400" y="305" text-anchor="middle" fill="#78716c" font-size="14">testimonials.jpg</text>
+</svg>
